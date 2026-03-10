@@ -73,6 +73,8 @@ The Smart Office architecture is meticulously divided into specialized functiona
 ### Network Topology
 The infrastructure is constructed hierarchically to ensure deterministic logical separation and network stability:
 
+![Global Topology](assets/images/global%20topology%20picture%20view%20in%20packet%20tracer.png)
+
 - **Router (Default Gateway)**: `192.168.1.1` - Acts as the core ingress/egress point, bridging the local office subnet to the simulated cloud environment.
 - **Simulated Cloud**: `192.168.1.2`
 - **Main Switch**: The backbone for distributing connectivity across all core infrastructure and servers.
